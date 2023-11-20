@@ -22,3 +22,19 @@ screen, but it turns inactive.
 1. made which were not. 
 saved prior to the 
 time‐out is lost.
+
+* The time‐out occurs. 
+** if no activity is 
+*** recorded by the 
+*application within *
+/30 minutes of use. /
+User screen may look. 
+* the same as last used screen, 
+1. but it turns inactive. 
+#+BEGIN_QUOTE
+Any changes that are. 
+#+END_QUOTE
+
+made which were not. 
+saved prior to the
+ time‐out is lost.
