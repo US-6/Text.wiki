@@ -1,4 +1,6 @@
-# The time‐out occurs. 
+[https://github.com/SubtitleEdit/subtitleedit/releases](https://github.com/SubtitleEdit/subtitleedit/releases)
+
+* The time‐out occurs. 
 ## if no activity is recorded 
 ### by the application 
 **within 30 minutes of use. **
@@ -10,6 +12,8 @@ _User screen may look. _
 > we're not saved prior. 
 to the time‐out are lost.
 ***
+! [] (https://images.app.goo.gl/1pK6X1nya83E32Pu7)
+
 
 # # The time‐out occurs. 
 * * if no activity is recorded
