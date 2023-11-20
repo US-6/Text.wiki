@@ -34,7 +34,6 @@ User screen may look.
 #+BEGIN_QUOTE
 Any changes that are. 
 #+END_QUOTE
-
 made which were not. 
-saved prior to the
+1. saved prior to the
  time‐out is lost.
